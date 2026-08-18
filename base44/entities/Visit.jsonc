@@ -1,0 +1,39 @@
+{
+  "name": "Visit",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "path": {
+      "type": "string"
+    },
+    "referrer": {
+      "type": "string"
+    }
+  },
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": true,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  },
+  "required": [
+    "session_id"
+  ]
+}

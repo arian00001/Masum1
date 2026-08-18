@@ -1,0 +1,17 @@
+{
+  "name": "SiteContent",
+  "type": "object",
+  "properties": {
+    "content": {
+      "type": "object",
+      "default": {}
+    }
+  },
+  "rls": {
+    "read": {},
+    "create": true,
+    "update": true,
+    "delete": true
+  },
+  "required": []
+}

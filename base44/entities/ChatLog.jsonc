@@ -1,0 +1,41 @@
+{
+  "name": "ChatLog",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "conversation_id": {
+      "type": "string"
+    },
+    "transcript": {
+      "type": "string",
+      "default": "[]"
+    },
+    "message_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": true,
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  },
+  "required": [
+    "user_email"
+  ]
+}

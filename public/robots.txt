@@ -1,0 +1,50 @@
+User-agent: *
+Allow: /
+Allow: /home
+Allow: /projects
+Allow: /skills
+Allow: /experience
+Allow: /services
+Allow: /gallery
+Allow: /testimonials
+Allow: /awards
+Allow: /contact
+Allow: /hire
+Allow: /profile
+Allow: /sitemap.xml
+Allow: /manifest.json
+Allow: /robots.txt
+
+# Allow Google bots specifically
+User-agent: Googlebot
+Allow: /
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.webp
+Allow: /*.woff
+Allow: /*.woff2
+Allow: /*.ttf
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+# Block only sensitive/admin paths from indexing
+User-agent: *
+Disallow: /admin
+Disallow: /settings
+Disallow: /max
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+Sitemap: https://arian00001.site/sitemap.xml
+Host: https://arian00001.site
